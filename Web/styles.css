@@ -1,0 +1,175 @@
+
+
+<style>
+    h1,ol,ul,li {
+        margin: 0;
+        padding: 0
+    }
+
+    a.btn {
+    display: inline-block;
+    font-family: arial, sans-serif;
+    font-size: 24px;
+    line-height: 24px;
+    text-decoration: none;
+    color: #e8eaed;
+    }
+
+    .nav{
+        text-align: right;
+    }
+    /* Style the whole search section */
+    .search-button {
+    display: flex;
+    align-items: center;       
+    gap: 16px;                  
+    margin-top: 30px;
+    justify-content: center;
+          
+    }
+
+    .search-button [name="bar"]{
+        display: flex;
+        flex-direction: row;   /* put the two forms on one line */
+        justify-content: center;
+        gap: 8px;
+
+    }
+    
+    .search-button form {
+        display: inline;
+    }
+    /* Style the text input to look like Google’s */
+    .search-button input[type="text"] {
+    width: 480px;
+    height: 44px;
+    border-radius: 24px;
+    border: 1px solid #5f6368;
+    background-color: #202124;
+    color: #e8eaed;
+    font-size: 16px;
+    padding: 0 16px;
+    outline: none;
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    }
+
+    .search-button input[type="text"]:focus {
+    border-color: #8ab4f8;
+    box-shadow: 0 0 3px #8ab4f8;
+    }
+
+
+    .search-button input[type="submit"]:hover {
+    background-color: #3c4043;
+    border: 1px solid #5f6368;
+    }
+
+    
+    body {
+        background: #202124
+    }
+
+    body,input,button, form {
+        font-size: 14px;
+        font-family: Arial,sans-serif;
+        color: var(--YLNNHc)
+    }
+
+    input[type="submit"] {
+    background-color: #303134;
+    border: 1px solid #303134;
+    color: #e8eaed;
+    margin: 11px 4px;
+    padding: 0 16px;
+    line-height: 27px;
+    height: 36px;
+    min-width: 54px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 8px;
+    font-family: Google Sans, Arial, sans-serif;
+    font-optical-sizing: none;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+    h1.logo {
+    background-color: #202124;
+    border: 1px solid #202124;
+    color: #e8eaed;
+    margin: 11px 4px;
+    padding: 0 16px;
+    line-height: 27px;
+    height: 36px;
+    min-width: 54px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 8px;
+    font-family: Google Sans, Arial, sans-serif;
+    font-optical-sizing: none;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+body.page-advanced .search-button form {
+  display: flex;
+  flex-direction: column;   /* stack input fields vertically */
+  align-items: flex-start;  /* left-align them */
+  gap: 10px; 
+  justify-content: flex-start;               /* space between each input */
+}
+
+body.page-advanced {
+  text-align: left;
+}
+
+
+body.page-advanced .search-button input[type="text"] {
+  width: 400px;
+  height: 36px;
+  border-radius: 4px;
+  border: 1px solid #5f6368;
+  background-color: #202124;
+  color: #e8eaed;
+  font-size: 14px;
+  padding: 4px 10px;
+  outline: none;
+}
+
+
+body.page-advanced .search-button form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  align-self: flex-end;    /* keeps the button aligned to the right edge */
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;   /* ensures left alignment */
+  gap: 16px;
+  margin-top: 30px;
+  width: 100%;
+}
+
+body.page-advanced .search-button form input[type="submit"] {
+  height: 30px;
+  margin: 10px 0;
+  padding: 0 12px;
+  background: #8ab4f8;
+  border-color: #8ab4f8;
+  color: #202124;
+  border: 1px solid #8ab4f8;
+  font-size: 11px;
+}
+
+body.page-advanced .search-button form input[type="submit"]:hover {
+border-color: #3079ed;
+background-color: #aecbfa;
+
+}
+
+
+</style>
